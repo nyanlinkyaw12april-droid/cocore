@@ -42,4 +42,4 @@ Type one question. All four respond in parallel. One workspace.
 
 Still in validation stage. If you have thoughts on the architecture or the concept, open an issue.
 
-**Waitlist:** cocore.app
+**Waitlist:**  https://lnkd.in/geeyvfT5
